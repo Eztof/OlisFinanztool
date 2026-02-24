@@ -1,0 +1,8 @@
+name = "finanzkompass-api"
+main = "index.js"
+compatibility_date = "2024-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "olisfinanztool"
+database_id = "dccd9f85-b877-4eb2-9c81-09502bcea90f"
